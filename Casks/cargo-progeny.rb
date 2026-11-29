@@ -12,26 +12,26 @@ cask "cargo-progeny" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_intel do
-      sha256 "d7f2e8cb25da4b7c8dcc8376e4ef146d6f233799ea8ebfca7a512459cfd3dda1"
+      sha256 "33205a1b6320bc065194fb8947c82cd9d8d51a27b4a4870422cdad435586d216"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/cargo-progeny_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "974dbc5f922eea57638341171305ced04db9fa51748da0c8768b569c2078f1b1"
+      sha256 "b2d7557301aee699fb1c9593f0b3bdb7807c33f848326d69971886d6430e0fc7"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/cargo-progeny_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "255684cef750b892917f68b4e6c7e802d52cc3cf51e8c8d1f80b9c6c6d9da358"
+      sha256 "5257b46d5383900d411e779822ccd469e10bf0c405f9481ceff9c8d33d1fca36"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/cargo-progeny_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "b35339adaf1e12f5228e769b94ef66bf3f5889aa08d2505d7899534771b04986"
+      sha256 "1627c65dc8798d60a94e34b51ba3509e91087b9b89436fc677c7644529cc8d70"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/cargo-progeny_#{version}_linux_arm64.tar.gz"
     end
   end
