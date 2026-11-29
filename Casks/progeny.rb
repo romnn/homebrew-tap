@@ -12,26 +12,26 @@ cask "progeny" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_intel do
-      sha256 "f53b0f016570d9ab2eabfbbb0faac49640a00c0b7c2a72ce31698281051ecb26"
+      sha256 "2e972ee2c3e95ad4c10483ae852bdcef57bd55598d07e5861952935befc4564b"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/progeny_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "9de2ba43e3f7de93ab357885f89e46b6d1b7844c261ad5b1f2dc4e874839eecc"
+      sha256 "78fdc8ac21d375b85cd6ec91bb2cf30a4a5040efef6d22c2a0a459105c7876b2"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/progeny_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "6dece55d4df3f22da7d9cca5d75ac14ef4a3caf71c08e8738b69f8ffeb94f583"
+      sha256 "bfaa13bd6bf640c1b27df57d55283a82681940d4daba20c31fa35b986de4fc37"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/progeny_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "727f0998b25bfdb84f63370345d16248bdc80ecbb8d7503c2db878fb77cff396"
+      sha256 "fa3c618346b44b86ff0a97fe43ccde9f4be219b4fce71b7fb81cad35ed8060d4"
       url "https://github.com/romnn/progeny/releases/download/v#{version}/progeny_#{version}_linux_arm64.tar.gz"
     end
   end
