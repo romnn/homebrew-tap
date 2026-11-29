@@ -12,26 +12,26 @@ cask "agentmux" do
     end
   end
 
-  version "0.0.13"
+  version "0.1.0"
 
   on_macos do
     on_intel do
-      sha256 "770e4f9015e7bf2577a4a8f7cb61eccf016b5fd0774c39af2d647903c4835925"
+      sha256 "8f8b3d503ded88527ff0f53d85a7330c30c0769632ceb51f79b565c65693bf36"
       url "https://github.com/romnn/agentmux/releases/download/v#{version}/agentmux_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "2d258ea64e88fadf2124b3f5368e2d830d862198a0430f549d4d16b665751233"
+      sha256 "5343c6eba406e11c095e908783a23057aa7cd237dffb6903ea933d968e7ca8a2"
       url "https://github.com/romnn/agentmux/releases/download/v#{version}/agentmux_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "454fe77322cecbde6168b146a42052e7e870f86aaaff420e72fcf6e954b22804"
+      sha256 "4258053a81297d0b6e81e73d9a14294e0714914a899429449a9284dae23019d0"
       url "https://github.com/romnn/agentmux/releases/download/v#{version}/agentmux_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "79868594817c53ca47cf47550a81c4955b295da98d144746996d2499074e3049"
+      sha256 "dc46411eaf45a838e057abf9d4fdba4e602822b1e7a009e7a7310431056a9be6"
       url "https://github.com/romnn/agentmux/releases/download/v#{version}/agentmux_#{version}_linux_arm64.tar.gz"
     end
   end
