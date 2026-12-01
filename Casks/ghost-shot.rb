@@ -12,26 +12,26 @@ cask "ghost-shot" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_intel do
-      sha256 "db595221f7af32e6a7b52d7be977a5ae8426defc401729424f58f23bc207c12b"
+      sha256 "220755dbe8e02f356e11c071710d2f5f7a2845e1c3015ac124cc81681383c1ac"
       url "https://github.com/romnn/ghost-shot/releases/download/v#{version}/ghost-shot_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "bc53d33270ffa9b534a2d267771736a3a27161d34e23f4f717f92a6281cd47fe"
+      sha256 "9b30da5fdc31fc84e71f4643a7e2607ecca6cbfe935753e4198e252003a51ee0"
       url "https://github.com/romnn/ghost-shot/releases/download/v#{version}/ghost-shot_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "c52751b2a24ada1119a3868f336807cd3925b59856a34f3671a8a92ae2339756"
+      sha256 "728379b72f0e78ff197a3168f3199c488bf9bae298f92aabdaabba92df269c7c"
       url "https://github.com/romnn/ghost-shot/releases/download/v#{version}/ghost-shot_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "9182a6f0c76e03579a814e511b9ba88f05df020d873a31aaa3022a97f19e4b17"
+      sha256 "05913f99db3a8176b6f577a51cd02c78d1888fb274b7fc1da6bce8eb9d4d4ea2"
       url "https://github.com/romnn/ghost-shot/releases/download/v#{version}/ghost-shot_#{version}_linux_arm64.tar.gz"
     end
   end
