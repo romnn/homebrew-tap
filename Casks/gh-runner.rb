@@ -2,25 +2,25 @@
 cask "gh-runner" do
   os macos: "darwin", linux: "linux"
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "212f55cd7f331ac706fdc37f0a1e4394d919c135693a3322d11cc51b7bbe21cb"
+      sha256 "7ede36e96af09bad4ab8025c328b9dc190eec2ee1fd52b17e289c3c1ff8a1a59"
       url "https://github.com/romnn/gh-runner/releases/download/v#{version}/gh-runner_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "95902c1cab7cf90953cd26c06548f1c21da986716b0be2b1e981042d87d80ea1"
+      sha256 "873b1729581c99b76bb768c4ac861da3e03c76cb7c61ff14fe70d650b60f599b"
       url "https://github.com/romnn/gh-runner/releases/download/v#{version}/gh-runner_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1bafe5b14f8ef9c1ff5358b6b49e58764412b8f724ed05f8f4f51c529cb6d8b4"
+      sha256 "031777ee530899dfa59b3c2919a7d25ce469589bedbb3d07e4341e3f863b61a9"
       url "https://github.com/romnn/gh-runner/releases/download/v#{version}/gh-runner_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e68dacbdaeb9324661a11bd1172d996cbc52a5928c992be9c350c4684de1cfad"
+      sha256 "d9d88c3ab6aa7064dd042aec903238674c8f33ff80373e5d3663249f00d0cf50"
       url "https://github.com/romnn/gh-runner/releases/download/v#{version}/gh-runner_#{version}_linux_amd64.tar.gz"
     end
   end
