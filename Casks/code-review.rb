@@ -12,26 +12,26 @@ cask "code-review" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "c7c954a50432d52e44a2ef4e7c3944b64ee7d91be9cda67da894de9433baec99"
+      sha256 "8459954b6ad8d127fb4941498ea1d1c889ac0b43ea5c6223efa5439b000dfd88"
       url "https://github.com/romnn/code-review/releases/download/v#{version}/code-review_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2ec79c637d0cca240eb81dbe346a6fc214c8369b22945ba4ee3f15400025c5b5"
+      sha256 "6a1eebb14624f51c27f5ee8bfef3db12b8b16eeda62ba91895a88a17d811faad"
       url "https://github.com/romnn/code-review/releases/download/v#{version}/code-review_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "97a898f06ec21b5e1ae2319a3e27329cd2333f3174ca9d7100ec8306e612ba25"
-      url "https://github.com/romnn/code-review/releases/download/v#{version}/code-review_#{version}_linux_arm64.tar.gz"
+      sha256 "9fe7f6c322d797fc47fb1ddf02a6b0fade134460c47243964c2a8807a5d0ff82"
+      url "https://github.com/romnn/code-review/releases/download/v#{version}/code-review_#{version}_linux_arm64_gnu.tar.gz"
     end
     on_intel do
-      sha256 "c19b90aecdbf48b49d129935d05af250cb0931b0964804b975995f151e23c4f5"
-      url "https://github.com/romnn/code-review/releases/download/v#{version}/code-review_#{version}_linux_amd64.tar.gz"
+      sha256 "805e27dfe42ec4bfb6cf61777aaa6c5ee570feb353adbc78af71fb43e143993d"
+      url "https://github.com/romnn/code-review/releases/download/v#{version}/code-review_#{version}_linux_amd64_gnu.tar.gz"
     end
   end
 
