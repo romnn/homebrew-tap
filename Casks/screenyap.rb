@@ -10,26 +10,26 @@ cask "screenyap" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_intel do
-      sha256 "b971af44f6edd843417ff8f77265ccc4b9439142ae4c456e4cbf34ab8b3e72df"
+      sha256 "75110b213cddfc0c5cb5b8e3b5a8eb67b3a699a1fecea194d525c68dea844d36"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "2099376cbbffa1d9d86da125d22dfa361ebb1e22bcd3d57b0a80e2dcf7f436d7"
+      sha256 "57b26af249600b3f7fb003b29995ef923b867bcc1cea844185011c3dc9508975"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "b21a58337123ee45e90507511b55862fa4965574d863e974ff0599a5a46abc66"
+      sha256 "1ed40506075caff15a8580484d5c4f986d5716cd1cf5eab7db5af9d3a67587c0"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "25b121edc0fd6a966bbda8d3b2e46f72b792af495d39d3865234cb057b223524"
+      sha256 "1363672254d7a9f0f4b98f9dfe9e13d61c8432227c695fd21678976e72153d6a"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_linux_arm64.tar.gz"
     end
   end
