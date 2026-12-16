@@ -12,31 +12,31 @@ cask "illumine" do
     end
   end
 
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "eb080b35039f86d49c7f03a93fdd0f0cc252e5e5398252bcc927f1d14b35c023"
+      sha256 "986e199811ded8d0a39ad6980be5464fdaeebf0117f4550b040ff55d0c16b7bb"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "94f022adb59c6fa869017b31ae9a0b6e8ce259ee28bc45cbf276884ce515cd89"
+      sha256 "fff9a17793f9299e5fa226449f4c15433d5fb781e4c3ff9bc9e4aa63616a01c1"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a8ca5e3e22063976edc500f58b69e075e103e6222f26ae82e4e7dd401bedfe4e"
+      sha256 "f62d96c764371e6c4227c39567e937aea8afc5ab29880fa7990af9d167be891c"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "92e968f88a0db4e69b4ee3f7e98c5907bab2eb5b67a86f5cef8c6355e6314bb3"
+      sha256 "42435ed01f00ae88bb4ed7046c5fdea8fb28f8f5795c0be8b07d00cfb4235347"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "illumine"
-  desc "Highlights the code blocks of a static site as code-review highlights code."
+  desc "Highlights the code blocks of built HTML pages and of a dev server's live preview with tree-sitter."
   homepage ""
 
   livecheck do
