@@ -12,25 +12,25 @@ cask "illumine" do
     end
   end
 
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "ba9b1da2ceebe94ea5ed698ec5d4ad8f9f679e90fd16735a0d1d6f49b7445429"
+      sha256 "917ae9ade944b7e4fb1b7e472ce0ecbb0c4b0e3ad39050e86fa23e1eab08f86f"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e91cc2eb30e538c1a446e3c145249a2b4d00b92c7645e16eb6476f7b2f10575b"
+      sha256 "39e9516873dc26e81a5ca007e89fc5882cfaad425d3a569e92051a4c5022903c"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "776e226b5b7a2d889dec9e8e0b394b25c6d45ca097bddab299ce021f939e8deb"
+      sha256 "95fb3c31b5fba26b50aa42720ba6c8dca3c45dfc9f5c1317e10aca2e9409d4e8"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7b9db17cdb9e219cec437be125235347d96046b09264a2f4c81942c67b161703"
+      sha256 "e10c8dc1245f21eb8fba932606e1fd61fccf0342bb60b39d5fc61816677ec1c5"
       url "https://github.com/romnn/illumine/releases/download/v#{version}/illumine_#{version}_linux_amd64.tar.gz"
     end
   end
