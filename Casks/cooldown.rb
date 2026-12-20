@@ -12,26 +12,26 @@ cask "cooldown" do
     end
   end
 
-  version "0.1.5"
+  version "0.1.6"
 
   on_macos do
     on_intel do
-      sha256 "b7ac1c4f05d37038d0d14e3adf9cd4580222eb02f6adaffb96717916b49b6556"
+      sha256 "3de55304f4ea26fd990b8e189b06724b2397a2da91d3e0ad8efe520f4ee57853"
       url "https://github.com/romnn/cooldown/releases/download/v#{version}/cooldown_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "86b34fc818b7cc13456954a40da287efccb6dac30bae3645eb463296bee9d338"
+      sha256 "6a0e48f21d74197a09399a5e4bc88555ad5bf5fdf3274b91ca873ddc19815d8a"
       url "https://github.com/romnn/cooldown/releases/download/v#{version}/cooldown_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "ccfe22c07604c03c1579c04f20cae36197f26eb5959278aec383910ab65861b6"
+      sha256 "3eaac8ab96b52d679e46f602ba54bc18f937733bf29201645a22919d53be5912"
       url "https://github.com/romnn/cooldown/releases/download/v#{version}/cooldown_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "05412701be85bc48a182838f82f8955098ca5bbf80e771faeb9caaa3268bbbcd"
+      sha256 "23e3894c92be8bf64da9f188e6c70960d9501f7969fb7ed44af34ebb4c86e76e"
       url "https://github.com/romnn/cooldown/releases/download/v#{version}/cooldown_#{version}_linux_arm64.tar.gz"
     end
   end
