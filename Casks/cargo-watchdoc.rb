@@ -2,27 +2,37 @@
 cask "cargo-watchdoc" do
   os macos: "darwin", linux: "linux"
 
-  version "0.3.10"
+  postflight_steps do
+    on_macos do
+      if_path_exists "/usr/bin/xattr" do
+        run "/usr/bin/xattr",
+            args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/cargo-watchdoc"],
+            must_succeed: false
+      end
+    end
+  end
+
+  version "0.3.11"
 
   on_macos do
     on_intel do
+      sha256 "b421a083e1bc93d842ff6b639b541c8ab25735ef6079d7b72ac5fb184d550aa9"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_darwin_amd64.tar.gz"
-      sha256 "782f7dc232cc95a6f8b77eb7ae6f76b1abc4ad36b22754a9f75d4dcb85cf44e0"
     end
     on_arm do
+      sha256 "ee4cdd00fe67701ec29e6decf83ae4fe2d7203ad112ab11fdc58b19f4dd61d8e"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_darwin_arm64.tar.gz"
-      sha256 "8e1eb7d6304257b570e105462cb46a035c59f6945dabbaf1748c84e4e6a34a18"
     end
   end
 
   on_linux do
     on_intel do
+      sha256 "0885745035d2cb7e06e328d8783a6078e4cf6e7646850896d5dcabbe8fe39332"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_linux_amd64.tar.gz"
-      sha256 "624eeaf0b813b9add77b18058f3768b0e3f5b516d7c7fceddd37f229b01b4094"
     end
     on_arm do
+      sha256 "cbc8a9d8da82b8a1a536756f94e1ea5db36a04fb6f5a309f828f0841360b8369"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_linux_arm64.tar.gz"
-      sha256 "0daf3e1d18f370b57e0146e8b84b85fa756821ac22c686b27e5353f1ac87d2cd"
     end
   end
 
@@ -35,12 +45,6 @@ cask "cargo-watchdoc" do
   end
 
   binary "cargo-watchdoc"
-
-  postflight do
-    if OS.mac? && File.exist?("/usr/bin/xattr")
-      system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{staged_path}/cargo-watchdoc"]
-    end
-  end
 
   # No zap stanza required
 
