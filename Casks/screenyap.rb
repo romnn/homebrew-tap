@@ -10,26 +10,26 @@ cask "screenyap" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_intel do
-      sha256 "dd64f881acd2c2a0b96a370f5f1bd9c894c42285859b4022d76a397d52943719"
+      sha256 "76dd40995635e3b9db0122e2e96c3f12451cc404aa3acee1d3b5d1ab4dc835b6"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "8e4a476afefc0e15a81aeda4341becd31f504deeb75ab122a76ef29655059ef8"
+      sha256 "fb8bcb7b1b1707b93e0fc4361182aaa2bd871861e7dbcc5db5a3244cdafca482"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "c83091e79380136bf0b43531f35c8d17c5cd7bbecd26c3867c6a7d734b6297d4"
+      sha256 "26fcf78911c9b027a10b773b907b88695a5d9b6b04404c507219a94f845e8fdc"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "a98c205b65ccfcb0dbae7b1a2b94aa2035b87356c4d3956fadb5145861ca920b"
+      sha256 "4973858e2969220378bfb8fc5e9022e2c689e9dcb991a686b2b5b24508061121"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_linux_arm64.tar.gz"
     end
   end
@@ -46,9 +46,7 @@ cask "screenyap" do
 
   caveats <<~EOS
     On Linux, screenyap needs Ubuntu 24.04 or newer, or another system with glibc 2.39,
-    and records through the system's GStreamer. On Debian and Ubuntu:
-      sudo apt install gstreamer1.0-pipewire gstreamer1.0-plugins-good \\
-        gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav
+    and the client libraries of PulseAudio and PipeWire, which desktops come with.
     Then run `screenyap setup` once.
   EOS
 end
