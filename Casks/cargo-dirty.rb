@@ -36,9 +36,13 @@ cask "cargo-dirty" do
 
   binary "cargo-dirty"
 
-  postflight do
-    if OS.mac? && File.exist?("/usr/bin/xattr")
-      system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{staged_path}/cargo-dirty"]
+  postflight_steps do
+    on_macos do
+      if_path_exists "/usr/bin/xattr" do
+        run "/usr/bin/xattr",
+            args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/cargo-dirty"],
+            must_succeed: false
+      end
     end
   end
 
