@@ -1,0 +1,8 @@
+{
+  "bumpversion": "bumpversion",
+  "cargo-bumpversion": "cargo-bumpversion",
+  "cargo-publish-crates": "cargo-publish-crates",
+  "cargo-watchdoc": "cargo-watchdoc",
+  "confirm": "confirm",
+  "tmux": "homebrew/core"
+}
