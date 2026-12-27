@@ -2,26 +2,36 @@
 cask "bumpversion" do
   os macos: "darwin", linux: "linux"
 
-  version "0.0.14"
+  postflight_steps do
+    on_macos do
+      if_path_exists "/usr/bin/xattr" do
+        run "/usr/bin/xattr",
+            args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/bumpversion"],
+            must_succeed: false
+      end
+    end
+  end
+
+  version "0.1.0"
 
   on_macos do
     on_intel do
-      sha256 "01b33e091ae9914d32cecd32c6daa34ff37b37b63db22bb5ba9422a017827fd4"
+      sha256 "23ac8a04372701d2531cdbe00fcdf924c5e15b28f48b4509b7c43c4ad85d6e83"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/bumpversion_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "43c453484dbb1b270179a209d4896ed20854d3090cc04f0d239d95261be7c116"
+      sha256 "27504f486faab7dbd6e152faad7703eb30af00a52c2a4a98dd55b7dab28325c9"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/bumpversion_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "1b21fe9ed8c0d7c0c417c7e546b6e2a81e51b3222b766caefc7bedfbeb0a5332"
+      sha256 "0342ae63a41127334f97f6042e3b79872c791e49e4201462100bad9d5fe41a24"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/bumpversion_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "0bf6bc7d546c76b5a18088a4e6b4292d5e24731806cbe6efdc15257982241e6e"
+      sha256 "8b4ff7d2f20cb07f6a9fb872ac8cb772521f24004608cca9364eafc74d7357d4"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/bumpversion_#{version}_linux_arm64.tar.gz"
     end
   end
@@ -35,16 +45,6 @@ cask "bumpversion" do
   end
 
   binary "bumpversion"
-
-  postflight_steps do
-    on_macos do
-      if_path_exists "/usr/bin/xattr" do
-        run "/usr/bin/xattr",
-            args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/bumpversion"],
-            must_succeed: false
-      end
-    end
-  end
 
   # No zap stanza required
 
