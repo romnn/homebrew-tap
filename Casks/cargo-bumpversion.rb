@@ -2,26 +2,36 @@
 cask "cargo-bumpversion" do
   os macos: "darwin", linux: "linux"
 
-  version "0.0.14"
+  postflight_steps do
+    on_macos do
+      if_path_exists "/usr/bin/xattr" do
+        run "/usr/bin/xattr",
+            args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/cargo-bumpversion"],
+            must_succeed: false
+      end
+    end
+  end
+
+  version "0.1.0"
 
   on_macos do
     on_intel do
-      sha256 "38ba8b81c5ea5f3a8690e8ab44b76517887348499b94f3676c0d024a9158b882"
+      sha256 "d6e1a112623a5131784cad55ab94ad4086377d408b5619fcf02b640171717bd8"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/cargo-bumpversion_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "be7f27aabcecdba9e1d6839bd211680055c34ffb181d24cf15c3b245bbfb0b1d"
+      sha256 "ab25eeb7903925b8393a37cdffbdb49f0f31212ceaf386f81ba8220dac148ca2"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/cargo-bumpversion_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "08ec0fe6d1e607e2ce1153b537c663005f177f367893452a6c2d2d4409a27908"
+      sha256 "8d114c4dd5057d75a728c49dd6db7eb36793620208e768d797223b31b0dc519c"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/cargo-bumpversion_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "cba2ccd9d9a9589cd1cdf381fd1a6c4660b5bb18191617ed7d6c5b106068f53d"
+      sha256 "3a8b73503f457aab23ea49722d3cedea9a62a68b51f7d9a6840045b225ce9e97"
       url "https://github.com/romnn/bumpversion/releases/download/v#{version}/cargo-bumpversion_#{version}_linux_arm64.tar.gz"
     end
   end
@@ -35,16 +45,6 @@ cask "cargo-bumpversion" do
   end
 
   binary "cargo-bumpversion"
-
-  postflight_steps do
-    on_macos do
-      if_path_exists "/usr/bin/xattr" do
-        run "/usr/bin/xattr",
-            args:         ["-dr", "com.apple.quarantine", "{{staged_path}}/cargo-bumpversion"],
-            must_succeed: false
-      end
-    end
-  end
 
   # No zap stanza required
 
