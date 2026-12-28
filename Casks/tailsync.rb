@@ -12,26 +12,26 @@ cask "tailsync" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_intel do
-      sha256 "1deedad14ffdea29ff39e9bc8752b6e136413f425c43aa9f3892a44de8de778e"
+      sha256 "cbeef19da5905cd6515d7886b2c3d725f210e00e70e8e53f36d9b9cf29a01310"
       url "https://github.com/romnn/tailsync/releases/download/v#{version}/tailsync_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "727f96586742b5d66e8347f6bb9767d0aac433e1bc9a2be602b506e5c044e7ff"
+      sha256 "a477630229bd67b9f0102a0d0e1eaca493c21b466e75df656f3cc7a4330bbf7d"
       url "https://github.com/romnn/tailsync/releases/download/v#{version}/tailsync_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "82d476f23ee28d7adba5c14f6857d2eb96ec57649321eeac88551c8e16c5a82f"
+      sha256 "4df68544589eaf502a6eefb0b0deb65d633a936ba3817d439b10888b4a8dda81"
       url "https://github.com/romnn/tailsync/releases/download/v#{version}/tailsync_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "157dda5c8776e9f4a2965376229272c9fd0bfc23c2ca51dbe5ee9257d71ca27e"
+      sha256 "21699c4504c4e5d2c17c7468a7c4e984170246a585b0e246e54a380a240878c0"
       url "https://github.com/romnn/tailsync/releases/download/v#{version}/tailsync_#{version}_linux_arm64.tar.gz"
     end
   end
