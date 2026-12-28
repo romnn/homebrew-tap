@@ -12,26 +12,26 @@ cask "cargo-feature-combinations" do
     end
   end
 
-  version "0.10.0"
+  version "0.11.0"
 
   on_macos do
     on_intel do
-      sha256 "01e4a52ba352dfefde301735d1de717e76dadbbeb6e95deaa6a714bc1cf50f9c"
+      sha256 "21684efec9e01f20682fee808a4d60118bcbf80afc21e0a83de686b1ff8d8dd9"
       url "https://github.com/romnn/cargo-feature-combinations/releases/download/v#{version}/cargo-feature-combinations_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "89b4ee0552132749898980e63c41ecfc7355d95bdfe07100e1a5b60f5edfddca"
+      sha256 "e18868d6753fbe854a5bbf3c57fd9e0ac9126de71702b2771a0334f1388c1094"
       url "https://github.com/romnn/cargo-feature-combinations/releases/download/v#{version}/cargo-feature-combinations_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "3eca3212eb531833926334b5f5d52d7b52ab59843cfe44e4fde81e2e8cc5e71b"
+      sha256 "8ef3985b2d977a7b8b3d7d47c08dcb4f6cc3118cae43d4cc6982b976283353e7"
       url "https://github.com/romnn/cargo-feature-combinations/releases/download/v#{version}/cargo-feature-combinations_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "f9c730b36e222c7e4817e041edc0888207f5eb9b05959dd509c9cbc44e6b7ce9"
+      sha256 "ae8639d4ab0f8801cd87dee1a79b5d077f76ebd7f149558f24c8752f4c150266"
       url "https://github.com/romnn/cargo-feature-combinations/releases/download/v#{version}/cargo-feature-combinations_#{version}_linux_arm64.tar.gz"
     end
   end
