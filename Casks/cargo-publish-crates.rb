@@ -12,26 +12,26 @@ cask "cargo-publish-crates" do
     end
   end
 
-  version "0.1.2"
+  version "0.2.0"
 
   on_macos do
     on_intel do
-      sha256 "2f594a62ef407459e979610db23d532ffdaff1388d81fe65e353cb1c7001e8a9"
+      sha256 "e2b8aa53236bc75ec0f3813c91468fd0a68863a2bdcc572311c307f42b134f3a"
       url "https://github.com/romnn/publish-crates/releases/download/v#{version}/cargo-publish-crates_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "17abcd56e0e9e684ec2eb88579dccf700fa37f43e49584f1c627ccf20a926623"
+      sha256 "a5defa22ed0cb50792a0d36afcd0ef71dcd5495651c33c1fca070fa63527db7c"
       url "https://github.com/romnn/publish-crates/releases/download/v#{version}/cargo-publish-crates_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "55bc5372db23de4d4786a9ccdd706e3df91d339b075017780eb3dd820d2874cd"
+      sha256 "494cb149a332044f5c63257e8ebe24650ee4cb83be3bacebe625c18a90a9296d"
       url "https://github.com/romnn/publish-crates/releases/download/v#{version}/cargo-publish-crates_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "aa06175cedac606c56647cdd057ac3fd6acfca134d2c1ae38f38abf4eaac71d3"
+      sha256 "61dc2a2d5ad93dddda4078ac893a562e18ad3e41347c23696cfac95a1d3a4f4e"
       url "https://github.com/romnn/publish-crates/releases/download/v#{version}/cargo-publish-crates_#{version}_linux_arm64.tar.gz"
     end
   end
