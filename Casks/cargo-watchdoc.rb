@@ -12,26 +12,26 @@ cask "cargo-watchdoc" do
     end
   end
 
-  version "0.3.11"
+  version "0.3.12"
 
   on_macos do
     on_intel do
-      sha256 "b421a083e1bc93d842ff6b639b541c8ab25735ef6079d7b72ac5fb184d550aa9"
+      sha256 "e6ad2fdad813485313439fdab2a56756aa9d0c48f9518df53d2d60124b74b3ae"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "ee4cdd00fe67701ec29e6decf83ae4fe2d7203ad112ab11fdc58b19f4dd61d8e"
+      sha256 "ddb30da5258c5743882d8f386482b9a9cf604cb32811a96b650ed77095a5e73d"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "0885745035d2cb7e06e328d8783a6078e4cf6e7646850896d5dcabbe8fe39332"
+      sha256 "fcae85d0d56fff1d6f4c8649c4278fe4a79c6ca45f702ab10898c0beed65638f"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "cbc8a9d8da82b8a1a536756f94e1ea5db36a04fb6f5a309f828f0841360b8369"
+      sha256 "81fe18e320e23c49df97cd535c14b15f67185eb399f9d626440f86a4886f3516"
       url "https://github.com/romnn/cargo-watchdoc/releases/download/v#{version}/cargo-watchdoc_#{version}_linux_arm64.tar.gz"
     end
   end
