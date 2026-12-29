@@ -12,26 +12,26 @@ cask "micromux" do
     end
   end
 
-  version "0.5.5"
+  version "0.5.6"
 
   on_macos do
     on_intel do
-      sha256 "d069ed92b3a0a3496ea5fb7591524f2bafa6f57f05cacebeebfffa0cba5c0669"
+      sha256 "95293f3452c30ff89f88a1a17ca89f42bea52901a35f207cb67f29d7a6674f78"
       url "https://github.com/romnn/micromux/releases/download/v#{version}/micromux_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "92e155e5d1b7849be54877fcc4f5307aff60adaadf84c5aa70f173cc96426f08"
+      sha256 "dd81da7407eff77c4d1745fb5efec4d2097514af5793b5903e118572b29686d8"
       url "https://github.com/romnn/micromux/releases/download/v#{version}/micromux_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "a898be158a4cbe205d55aa82d975b2ad0370846cbc4327f4ffd1c1e2458296a0"
+      sha256 "22d16ad9a864b76b6c27440260b45b68618a08e57c9d73af4a5ce5b0fb7bde3f"
       url "https://github.com/romnn/micromux/releases/download/v#{version}/micromux_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "0de6e2dd754301646c976380d500ea6ea268fed4be8197bbeb23978707043859"
+      sha256 "90f329df28c652fdba680b2634e7f06e0305daf0ab7e06fa571ef61d18c02548"
       url "https://github.com/romnn/micromux/releases/download/v#{version}/micromux_#{version}_linux_arm64.tar.gz"
     end
   end
