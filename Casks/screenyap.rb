@@ -10,26 +10,26 @@ cask "screenyap" do
     end
   end
 
-  version "0.3.0"
+  version "0.3.1"
 
   on_macos do
     on_intel do
-      sha256 "76dd40995635e3b9db0122e2e96c3f12451cc404aa3acee1d3b5d1ab4dc835b6"
+      sha256 "4bd026638c4054d14f2bc8f8a2595ed53eaa106e9e0a3a5ce5b537d6af690041"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "fb8bcb7b1b1707b93e0fc4361182aaa2bd871861e7dbcc5db5a3244cdafca482"
+      sha256 "e2f2f990d130482e576df13485a736bb753101d302dc60165e038231c9f236c8"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "26fcf78911c9b027a10b773b907b88695a5d9b6b04404c507219a94f845e8fdc"
+      sha256 "b4b5f2d4a827b0b1d7869ba7af9ca074a7892989326d9ef30ac48190ea50e0f3"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "4973858e2969220378bfb8fc5e9022e2c689e9dcb991a686b2b5b24508061121"
+      sha256 "013f7cd8b126f22248822b7f4c18b5aae0c7fb96432f1c7bfaf443c8cbb4ac2d"
       url "https://github.com/romnn/screenyap/releases/download/v#{version}/screenyap_#{version}_linux_arm64.tar.gz"
     end
   end
@@ -45,8 +45,10 @@ cask "screenyap" do
   binary "screenyap"
 
   caveats <<~EOS
-    On Linux, screenyap needs Ubuntu 24.04 or newer, or another system with glibc 2.39,
-    and the client libraries of PulseAudio and PipeWire, which desktops come with.
+    On Linux, screenyap needs Ubuntu 22.04 or newer, or another system with glibc 2.35
+    and libstdc++ 12, and the client libraries of PulseAudio and PipeWire, which desktops
+    come with.
+    On Intel and AMD it needs a CPU with AVX2.
     Then run `screenyap setup` once.
   EOS
 end
