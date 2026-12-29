@@ -12,33 +12,33 @@ cask "yoink" do
     end
   end
 
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_intel do
-      sha256 "382fb09987b7b3654477ef7e8f83cdfc8f30c9aefda40cd671d1941ca096c764"
+      sha256 "2907e9eff223ca342c3e43966aea864ab2628357278f4e926d95752db790995a"
       url "https://github.com/romnn/yoink/releases/download/v#{version}/yoink_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "3b6dbb949cae98b11f390ca72c3a57fea02ad243369e3129d13e1cfe0c62f9c1"
+      sha256 "32145b8da0d4018bc5ff7c9ff49394764790c9330d17a5d75331b4b7d625f3fc"
       url "https://github.com/romnn/yoink/releases/download/v#{version}/yoink_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "2cf18f246e74607d105575d0cf19061ec7dcf0437dd81a9ff56034bbce505a9c"
+      sha256 "9bd420b9e739f5364f6b9f097f3ae2240539214f36670afbbc29112f152714ad"
       url "https://github.com/romnn/yoink/releases/download/v#{version}/yoink_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "41d1ba1c854f6d23a7382c3cd68aa7c865f6e372ce1978cbab48a18860edd62a"
+      sha256 "291242fd84308df71238e0619ca3adf2c9874c8c9d017eed294df189db271bb2"
       url "https://github.com/romnn/yoink/releases/download/v#{version}/yoink_#{version}_linux_arm64.tar.gz"
     end
   end
 
   name "yoink"
   desc "A zero-setup shared clipboard for your local network."
-  homepage ""
+  homepage "https://github.com/romnn/yoink"
 
   livecheck do
     skip "Auto-generated on release."
