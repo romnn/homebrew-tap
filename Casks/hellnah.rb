@@ -12,26 +12,26 @@ cask "hellnah" do
     end
   end
 
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_intel do
-      sha256 "ec37fb01c0382f178bf40a9d2136f1d630b633b2c38b19a84a13730b9c19c56b"
+      sha256 "1ff845db56ab30adf6e0c69bb3a4764bb7243ce2b8984bbca66da97c603c7523"
       url "https://github.com/romnn/hellnah/releases/download/v#{version}/hellnah_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "8612f8ecfad7ac25a4f0b0a17e258250667400bf194518c8f83906a702f8d6cb"
+      sha256 "58da3f0a387426f64e47f04c406312e480766d1e2a8e5cda69c546ff956e17f5"
       url "https://github.com/romnn/hellnah/releases/download/v#{version}/hellnah_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "9de6bad56ae2d3ac93fc873a1523d205b4d33dac40cf5267df636d8e3515244d"
+      sha256 "657d7282eecd1f89336e29edec2cc3d9cab484df93aba36b7ffd78a09e4d887e"
       url "https://github.com/romnn/hellnah/releases/download/v#{version}/hellnah_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "5254de8665b1175c5cb32cbfc2c3ca12694dc030b2055b9f3cc00e2e5e637df0"
+      sha256 "d50dbb165835eb3b7e088a7cbe220d5f37569f36b2d969e645df9b927cd63f6d"
       url "https://github.com/romnn/hellnah/releases/download/v#{version}/hellnah_#{version}_linux_arm64.tar.gz"
     end
   end
