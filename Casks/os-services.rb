@@ -4,31 +4,31 @@ cask "os-services" do
     app "IP-KVM OS Services.app"
   end
 
-  version "1.0.0"
+  version "1.1.0"
 
   on_macos do
     on_arm do
-      sha256 "7697d309781c03c9d6bec913e7b126061b8fe1abc2f2b8d935599fbc60a41778"
+      sha256 "af4aa32633bbb400514130825bdd56e7b4814e028c40dba9c06032b737a8430d"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a227c18d7c5105ee3546dcc34c941a119dc314e4b0489dc476d44ed3da348a32"
+      sha256 "9edc4eaa226b1d0c0e1a97f8f245ee5f54cf3ff97398ad0435acac51111334a4"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f69379024226ce3cae9dedf8baa5867430bb46df031d7e25d054d538c975e0e0"
+      sha256 "97d62b1a9f982bc314eec6a10a3b13cf974606933ca9c1d26b0c5061f2a92210"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3b22f443939214cd96017fa89851f984ec738bf82c59b5f8e1ac6c4e0c6036dc"
+      sha256 "f1f67f9884f42c1ad4e628548ea829cea41c7f206859f7ea30efaa0d01d90209"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "os-services"
-  desc "Shows and controls the screen of this computer from another one"
+  desc "Remote desktop server, over Tailscale or through a JetKVM"
   homepage "https://github.com/romnn/os-services"
 
   livecheck do
