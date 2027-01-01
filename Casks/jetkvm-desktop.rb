@@ -12,26 +12,26 @@ cask "jetkvm-desktop" do
     end
   end
 
-  version "1.1.0"
+  version "1.2.0"
 
   on_macos do
     on_intel do
-      sha256 "bde405a74d2117ca1e0e44e9495f8cf87b01931c0689f9a2c6de0c10e32c80ae"
+      sha256 "ec34bd08ed614932b08a58cdb6a1a54225914f7af43ead18d8cf7069b7e83117"
       url "https://github.com/romnn/jetkvm-desktop-rs/releases/download/v#{version}/jetkvm-desktop_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "e044975ebc621720cee9dcde781de8626af7b878c1bc3eb9732756e016e6a930"
+      sha256 "d71e4502e3137d748119c7ab0eb8ae7a678dbb018f38c4eaca12e6294b369ebd"
       url "https://github.com/romnn/jetkvm-desktop-rs/releases/download/v#{version}/jetkvm-desktop_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "4fae9d45a0d29cf250947546d5879a2a5bb415465f3dd999305ab16516d8e224"
+      sha256 "4b2fead90352cd71d66ad7f3397fb59969edb98a3e725e15b5393890ad67b6b3"
       url "https://github.com/romnn/jetkvm-desktop-rs/releases/download/v#{version}/jetkvm-desktop_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "d9278a04e56f684a8059c12217c2aeb294671dd76f9855473544f3b0a53eaa55"
+      sha256 "77ffb20fe3b9af28753335dcbc96c8d1fafb9ccab706f0796068dc0b1edc8535"
       url "https://github.com/romnn/jetkvm-desktop-rs/releases/download/v#{version}/jetkvm-desktop_#{version}_linux_arm64.tar.gz"
     end
   end
