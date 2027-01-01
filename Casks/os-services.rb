@@ -4,25 +4,25 @@ cask "os-services" do
     app "IP-KVM OS Services.app"
   end
 
-  version "1.1.2"
+  version "1.1.3"
 
   on_macos do
     on_arm do
-      sha256 "b20255d6ce0f77ef8efcf9ae939c5e46c5c1cc69ceb2cc6b67037f721a2efb45"
+      sha256 "16a0e8c457aab024c07422f4c912c22233e829500c28e4fc79fba369c6d830eb"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "eeb82e181770d304268136c8d575a544f5295f8fcc5b202e748a2634821ac049"
+      sha256 "aabc3f46205f8aa492281c07c34f05a92d7f68cc9b80bcf4aa5356239dd01e11"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5dacc46bbf8596de27c265c50d902a2f871023e73e75491958a1ea5405eb4f25"
+      sha256 "b0427d91a16efa9fe4bc48a97402cf22d43a29c5f69ec63667770f71125a084a"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "38f58345b68b6a129a96a96a8843745e669f33b34c7a8ed0797ae3456c365f5f"
+      sha256 "18ae333b4ebc77687ba6ab6393aa1ddcc37afac6be8255943b093e2f02ba7493"
       url "https://github.com/romnn/os-services/releases/download/#{version}/os-services_#{version}_linux_amd64.tar.gz"
     end
   end
